@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="296" viewBox="0 0 1050 296" role="img" aria-labelledby="title desc">
+  <title id="title">OuroDTA affinity prediction</title>
+  <desc id="desc">Two frozen encoders represent a compound and a protein. Learned linear projections yield two 128-dimensional vectors. A regression network predicts one affinity score from their concatenation.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0 7 3.5 0 7Z" fill="#687d91"/>
+    </marker>
+    <style>
+      text {font-family: "DejaVu Sans",Arial,sans-serif; fill:#163449; text-anchor:middle}
+      .label {font-size:12px; font-weight:700; letter-spacing:1.6px; fill:#577187}
+      .name {font-size:18px;font-weight:700}
+      .detail {font-size:15px;fill:#38586b}
+      .wire {stroke:#687d91; stroke-width:2; fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1050" height="296" rx="18" fill="#f7fafc"/>
+  <text class="label" x="95" y="34">INPUT</text>
+  <text class="label" x="306" y="34">FROZEN ENCODER</text>
+  <text class="label" x="546" y="34">PROJECTION</text>
+  <text class="label" x="850" y="34">AFFINITY REGRESSION</text>
+  <g fill="#e0f3f0" stroke="#9bcac3">
+    <rect x="199" y="57" width="218" height="88" rx="12"/>
+    <rect x="465" y="57" width="155" height="88" rx="12"/>
+  </g>
+  <g fill="#e7edfc" stroke="#adc2eb">
+    <rect x="199" y="179" width="218" height="88" rx="12"/>
+    <rect x="465" y="179" width="155" height="88" rx="12"/>
+  </g>
+  <g fill="none" stroke="#10796f" stroke-width="3" stroke-linejoin="round">
+    <path d="M53 84 67 76 81 84V100L67 108 53 100Z M81 84 95 76 109 84V100L95 108 81 100 M109 84 122 76 135 84"/>
+    <path d="M59 87 67 82 M59 97 67 102 M86 87 95 82 M104 88V97" stroke-width="2"/>
+  </g>
+  <text class="detail" x="94" y="134">SMILES</text>
+  <path d="M45 217 C50 174 80 198 73 216 S52 220 82 201 S99 249 114 217 S132 197 143 205" fill="none" stroke="#4568aa" stroke-width="5" stroke-linecap="round"/>
+  <text class="detail" x="94" y="256">Sequence</text>
+  <g class="name">
+    <text x="308" y="96">Ouroboros M1c</text>
+    <text x="308" y="218">ESM-2</text>
+    <text x="543" y="96">Linear</text>
+    <text x="543" y="218">Linear</text>
+  </g>
+  <g class="detail">
+    <text x="308" y="122">2,048 features</text><text x="308" y="244">2,560 features</text>
+    <text x="543" y="122">2,048 → 128</text><text x="543" y="244">2,560 → 128</text>
+  </g>
+  <g class="wire">
+    <path d="M152 101H190"/><path d="M152 223H190"/>
+    <path d="M417 101H457"/><path d="M417 223H457"/>
+    <path d="M620 101H647Q660 101 660 114V135Q660 148 673 148H687"/>
+    <path d="M620 223H647Q660 223 660 210V189Q660 176 673 176H687"/>
+    <path d="M845 162H873"/>
+  </g>
+  <rect x="695" y="94" width="150" height="136" rx="12" fill="#fff" stroke="#c8d7e2"/>
+  <text class="name" x="770" y="127">Concatenate</text>
+  <g fill="#209889"><rect x="718" y="145" rx="3" width="9" height="29"/><rect x="731" y="145" rx="3" width="9" height="29"/><rect x="744" y="145" rx="3" width="9" height="29"/><rect x="757" y="145" rx="3" width="9" height="29"/></g>
+  <g fill="#5778b9"><rect x="774" y="145" rx="3" width="9" height="29"/><rect x="787" y="145" rx="3" width="9" height="29"/><rect x="800" y="145" rx="3" width="9" height="29"/><rect x="813" y="145" rx="3" width="9" height="29"/></g>
+  <text class="detail" x="770" y="203">256 features</text>
+  <rect x="880" y="94" width="150" height="136" rx="12" fill="#153a51"/>
+  <text x="955" y="130" class="name" style="fill:white">MLP</text>
+  <path d="M955 145V174" class="wire" style="stroke:#91acbb"/>
+  <text x="955" y="204" style="fill:#aff2db; font-size:16px; font-weight:700">Affinity score</text>
+</svg>
